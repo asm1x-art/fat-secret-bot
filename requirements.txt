@@ -1,0 +1,6 @@
+aiogram
+loguru
+httpx
+pydantic
+pydantic_settings
+python-dotenv
